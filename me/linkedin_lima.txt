@@ -1,0 +1,105 @@
+Li Ma 
+Senior BI Engineer with business and technology proficiency 
+ 
+WORK EXPERIENCE 
+VML MAP, Barcelona, Spain                                                 03/2024 – Present     
+World leaders in Marketing Automation, Personalization, Loyalty, and CRM. 
+Senior Business Intelligence Consultant  
+● Architected and deployed  end-to-end self -service data models across 
+Tableau, Power BI, and Snowflake,  enabling cross -functional users to 
+access insights independently 
+● Modernized data infrastructure  by designing and maintaining robust ETL 
+pipelines using SQL and stored procedures in dbt for improved version control 
+and testing capabilities 
+● Optimized reporting flexibility  by reverse-engineering legacy systems and 
+refactoring business logic into the data warehouse layer,  reducing 
+dependency on specific tools by 40%. 
+● Streamlined operational decision -making through creation of embedded 
+daily/weekly analytical dashboards with automated alerts for key stakeholders 
+● Leveraged AI -powered development tools  like GitHub Copilot within dbt 
+and Snowflake workflows to accelerate code generation, automate repetitive 
+tasks, and improve code quality while reducing development time by 30%. 
+TD Synnex, Barcelona, Spain                                              09/2021 – 02/2024 
+Global IT distribution and services firm. 
+Senior BI Analyst  
+● Reporting directly to Senior Director leadership of Digital Transformation  
+initiative to shape business models and go-to-market approach. 
+Engaged with cross -functional teams to combine a strategic mindset 
+with strong insight and analytical abilities to develop and deploy the CX 
+Roadmap. 
+● Partnered with UX teams to incorporate CX data and research into product 
+iterations and optimization roadmaps. Promoted and supported a test 
+and shared the findings throughout the business.  
+● Managed qualitative and quantitative data from various sources by 
+leveraging Snowflake and Tableau to provide insights into TD's 
+business performance and customer behavior.  
+● Led the PBI migration in collaboration with Lead Business Analyst, IT and 
+Data Practice teams in terms of data pipeline solution design and to new 
+reporting schema development, which reduced report generation time by 
+70%. 
+Amazon, Barcelona, Spain                                                  04/2020 – 09/2021 
+Customer centric e-commerce and online marketplace services 
+Business Intelligence Specialist  
+● Led reporting schema design to display compliance team performance, 
+which increases 95% efficiency in identifying the key driver for the defect.  
+● Streamlined development and implementation  of structures and 
+processes have enabled the Quality Team to consistently achieve 
+KPIs, with an average accuracy rate exceeding 99% in Q1 2021.  
+● Analyzed data on defect trends and root causes & identify opportunities 
+for quality improvements.  
+ 
+PREVIOUS EXPERIENCE 
+ 
+Technical Support Analyst, HP, Barcelona, Spain 09/2018 – 04/2020 
+Project Coordinator, Immersive Planet, Barcelona, Spain 08/2014 – 08/2018 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data Analytics / Architecture 
+ 
+ 
+ 
+Stakeholder Management 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SQL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Udemy , 2023 
+ 
+Data Product Manager 
+Udacity , 2023 

@@ -1,0 +1,10 @@
+From Data Analytic Engineer → AI System Architect | Designing intelligent data systems where humans and AI co-create
+My career has always been about desiging structure - physical, informational, and now intelligent.
+Now I am evolving from building data solutions to architecting the systems behind them — connecting AI agents, data pipelines, and human reasoning into cohesive frameworks.
+With a background in architecture and analytics, I combine system thinking with AI orchestration to explore how intelligent workflows can transform the way we deliver value.
+🔹 Focus: Turning System Thinking into System Design
+🔹 Tools: GCP Vertex AI, Snowflake Cortex AI, Python, Adobe data platforms, experimentation..etc. (more to come)
+🔹 Mission: Build AI systems that enhance human creativity, not replace it.
+“Designing the architecture for human–AI collaboration.”
+Open to collaboration on multi-agent systems, intelligent data architecture, and applied AI innovation.
+Bridging data, AI, and human creativity.
